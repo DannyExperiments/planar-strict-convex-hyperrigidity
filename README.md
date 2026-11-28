@@ -1,5 +1,6 @@
 # Planar Strictly Convex Hyperrigidity
 
+[![Repository verification](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/verify.yml)
 [![Fresh paper build](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/paper.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/paper.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21762465.svg)](https://doi.org/10.5281/zenodo.21762465)
 
@@ -13,6 +14,10 @@
 >   checks only a foundational layer, not the main theorem or its corollaries.
 
 [Paper (PDF)](paper/planar_strict_convex_hyperrigidity.pdf) ·
+[Planar proof](source/Artifact_B_planar_compact_convex.md) ·
+[LaTeX source](paper/planar_strict_convex_hyperrigidity.tex) ·
+[Claims and review status](CLAIMS_MATRIX.md) ·
+[Version DOI](https://doi.org/10.5281/zenodo.21762466) ·
 [Full-pass audit](audits/final_corrective_release_signoff_v4_pass.md) ·
 [Release notes](release/RELEASE_NOTES_v1.0.0.md) ·
 [Frozen evidence packet](release/planar-strict-convex-hyperrigidity-final-evidence-v4.zip)
@@ -50,6 +55,14 @@ PX=XP,\qquad PY=YP.
 resolution, not a counterexample or disproof.  The main theorem below
 strengthens the result to POVM/PVM uniqueness on every compact convex set of
 affine dimension at most two.
+
+## Explore the proof in 3D
+
+![A paraboloid, its chord, and the Jensen gap at a moving barycenter](visualization/proof.gif)
+
+The orange segment is the difference between averaging the heights of two atoms and evaluating the blue-green paraboloid at their average position. For masses `t` and `1−t`, it has length `2t(1−t)` in height units. It vanishes precisely at the endpoints. This illustrates the scalar strict-convexity mechanism. The theorem also treats operator-valued measures and diffuse spectra.
+
+[Download the offline 3D explorer](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/raw/refs/heads/main/visualization/explorer.zip) and open `index.html` to rotate the view and change the example. [View the explorer source](visualization/index.html).
 
 ## Main theorem
 
