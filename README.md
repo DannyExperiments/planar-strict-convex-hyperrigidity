@@ -2,6 +2,7 @@
 
 [![Repository verification](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/verify.yml)
 [![Fresh paper build](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/paper.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/paper.yml)
+[![Partial Lean polarization check](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/lean-polarization.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/planar-strict-convex-hyperrigidity/actions/workflows/lean-polarization.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21762465.svg)](https://doi.org/10.5281/zenodo.21762465)
 
 > **Status: proof; AI-audited; specialist human review pending.**
@@ -10,8 +11,7 @@
 >   the mathematical text is unchanged since signoff.
 > - **Prior art:** two literature searches found no prior theorem with the full
 >   two-dimensional scope; absolute historical priority is not claimed.
-> - **Formalization:** this is not a full Lean verification. The Aristotle return
->   checks only a foundational layer, not the main theorem or its corollaries.
+> - The [partial Lean check](formalization/CheckPolarization.lean) covers polarization: if two positive operator-valued measures have the same diagonal scalar measure for every vector, they agree on all measurable sets. The main theorem and its operator corollaries remain open in Lean.
 
 [Paper (PDF)](paper/planar_strict_convex_hyperrigidity.pdf) ·
 [Planar proof](source/Artifact_B_planar_compact_convex.md) ·

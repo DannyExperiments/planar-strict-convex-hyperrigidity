@@ -51,3 +51,7 @@ independent local kernel check.
 ```text
 1887d86be11c597cfcbc604346b3efb55260cb3bbecbf69720443c5210b6bc1f  formalization/6f13344c-d5b5-4805-ab3d-e779ff868afb-aristotle.tar.gz
 ```
+
+## Independent replay of the polarization step
+
+The [Lean workflow](../.github/workflows/lean-polarization.yml) builds only the pinned v4.28.0 module `RequestProject.POVM`. The [axiom audit](CheckPolarization.lean) checks `POVM.agree_of_diagMeasure_eq` and allows only propositional extensionality, classical choice and quotient soundness in its transitive dependencies. The compiled module imports Mathlib directly. The three unfinished declarations remain in the separate Statements module.

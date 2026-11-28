@@ -1,0 +1,27 @@
+name: Partial Lean polarization check
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  polarization:
+    name: Check equality of POVMs from diagonal measures
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build only the foundational POVM module
+        uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          lake-package-directory: formalization/aristotle_return_v1
+          auto-config: false
+          build: true
+          build-args: RequestProject.POVM
+          use-mathlib-cache: true
+      - name: Check the polarization theorem and its transitive axioms
+        working-directory: formalization/aristotle_return_v1
+        run: lake env lean -DwarningAsError=true ../CheckPolarization.lean
